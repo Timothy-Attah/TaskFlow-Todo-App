@@ -105,7 +105,7 @@ Make sure you have installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Timothy-Attah/TaskFlow-Todo-App.git
 ```
 
 ### 2. Navigate to the Project Directory
@@ -205,7 +205,7 @@ TaskFlow demonstrates modern full-stack application development through the inte
 
 Explore TaskFlow:
 
-[View Live Application](YOUR_LIVE_WEBSITE_URL)
+[View Live Application](https://taskflow-todo-app-theta.vercel.app/)
 
 ## 👨‍💻 Author
 
