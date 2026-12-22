@@ -195,11 +195,11 @@ TaskFlow demonstrates modern full-stack application development through the inte
 
 ## 🔒 Security Considerations
 
-- Passwords are hashed before storage.
+- **Passwords** are hashed before storage.
 - Protected routes restrict access to authenticated users.
 - Task operations are scoped to the authenticated user.
 - Environment variables are used for sensitive credentials.
-- Google OAuth credentials are configured separately from application code.
+- **Google OAuth** credentials are configured separately from application code.
 
 ## 🌐 Live Demo
 
