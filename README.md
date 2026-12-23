@@ -11,6 +11,7 @@ The application combines a clean, responsive user interface with practical funct
 ## ✨ Features
 
 ### 🔐 Authentication & Security
+
 - Email and password authentication.
 - Optional Google OAuth sign-in.
 - Secure password hashing with bcrypt.
@@ -18,51 +19,57 @@ The application combines a clean, responsive user interface with practical funct
 - User-scoped task management to keep personal tasks separate.
 
 ### 📝 Task Management
+
 - Create, view, update, and delete tasks.
 - Mark tasks as completed or active.
 - Persistent task storage with MongoDB.
 - Organized task management experience.
 
 ### 🎯 Priority Management
+
 - Assign Low, Medium, or High priority levels.
 - Visual priority badges for quick identification.
 - Priority-based task sorting.
 
 ### 📅 Due Date Management
+
 - Optional due date selection.
 - Highlighting of overdue tasks.
 - Better visibility into upcoming deadlines.
 
 ### 🔎 Filtering & Organization
+
 - View all tasks.
 - Filter active tasks.
 - Filter completed tasks.
 - Filter tasks by priority.
 
 ### 🎨 Theme Customization
+
 - Dark and light theme support.
 - Theme preference persisted using localStorage.
 - Consistent interface across theme modes.
 
 ### 📱 Responsive Design
+
 - Mobile-friendly layouts.
 - Responsive components and navigation.
 - Optimized experience across desktop, tablet, and mobile devices.
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| Next.js 16 | Full-stack React framework |
-| React 19 | UI development |
-| TypeScript | Type safety |
-| Tailwind CSS 4 | Styling and responsive design |
-| Prisma ORM 6 | Database access and management |
-| MongoDB | Database and persistent storage |
-| NextAuth.js (Auth.js) | Authentication and OAuth |
-| bcryptjs | Password hashing |
-| Zod | Data validation |
-| React Icons | Icon library |
+| Technology            | Purpose                         |
+| --------------------- | ------------------------------- |
+| Next.js 16            | Full-stack React framework      |
+| React 19              | UI development                  |
+| TypeScript            | Type safety                     |
+| Tailwind CSS 4        | Styling and responsive design   |
+| Prisma ORM 6          | Database access and management  |
+| MongoDB               | Database and persistent storage |
+| NextAuth.js (Auth.js) | Authentication and OAuth        |
+| bcryptjs              | Password hashing                |
+| Zod                   | Data validation                 |
+| React Icons           | Icon library                    |
 
 ## 📸 Screenshots
 
@@ -172,15 +179,15 @@ http://localhost:3000
 
 ## 📦 Available Scripts
 
-| Command | Description |
-|---|---|
-| `npm run dev` | Starts the development server |
-| `npm run build` | Generates Prisma Client and builds the application |
-| `npm run start` | Starts the production server |
-| `npm run lint` | Runs ESLint |
-| `npm run db:push` | Synchronizes the Prisma schema with the database |
-| `npm run db:studio` | Opens Prisma Studio |
-| `npx prisma generate` | Generates Prisma Client |
+| Command               | Description                                        |
+| --------------------- | -------------------------------------------------- |
+| `npm run dev`         | Starts the development server                      |
+| `npm run build`       | Generates Prisma Client and builds the application |
+| `npm run start`       | Starts the production server                       |
+| `npm run lint`        | Runs ESLint                                        |
+| `npm run db:push`     | Synchronizes the Prisma schema with the database   |
+| `npm run db:studio`   | Opens Prisma Studio                                |
+| `npx prisma generate` | Generates Prisma Client                            |
 
 ## 🏗️ Architecture & Implementation
 
@@ -203,7 +210,7 @@ TaskFlow demonstrates modern full-stack application development through the inte
 
 ## 🌐 Live Demo
 
-Explore TaskFlow:
+**Explore TaskFlow:**
 
 [View Live Application](https://taskflow-todo-app-theta.vercel.app/)
 
@@ -211,7 +218,7 @@ Explore TaskFlow:
 
 Developed by **Timothy Attah**.
 
-If you find this project useful or interesting, feel free to explore the repository and leave a star!
+If you find this project useful or interesting, feel free to explore the repository and leave a **star**!
 
 ---
 
