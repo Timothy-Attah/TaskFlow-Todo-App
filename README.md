@@ -223,3 +223,5 @@ If you find this project useful or interesting, feel free to explore the reposit
 ---
 
 **Built with Next.js, TypeScript, Prisma ORM, MongoDB, and Auth.js.**
+
+<p>This is an amazing tech work</p>
