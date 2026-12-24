@@ -227,3 +227,7 @@ If you find this project useful or interesting, feel free to explore the reposit
 <p>This is an amazing tech work</p>
 
 <p>I had issues with the following:</p>
+
+<ul>
+  <li>Working with auth</li>
+</ul>
