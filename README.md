@@ -232,5 +232,5 @@ If you find this project useful or interesting, feel free to explore the reposit
   <!-- <li>Working with auth</li> -->
   <!-- <li>Version issues with vercel</li> -->
   <!-- <li>Connecting with the mongodb database</li> -->
-  <li>Typescript linting issues when building the project</li>
+  <!-- <li>Typescript linting issues when building the project</li> -->
 </ul>
